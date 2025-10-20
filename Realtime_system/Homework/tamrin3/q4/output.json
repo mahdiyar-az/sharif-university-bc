@@ -1,0 +1,62 @@
+[
+  {
+    "time": 0,
+    "task": "-"
+  },
+  {
+    "time": 1,
+    "task": "-"
+  },
+  {
+    "time": 2,
+    "task": "T2"
+  },
+  {
+    "time": 3,
+    "task": "T1"
+  },
+  {
+    "time": 4,
+    "task": "T1"
+  },
+  {
+    "time": 5,
+    "task": "T2"
+  },
+  {
+    "time": 6,
+    "task": "-"
+  },
+  {
+    "time": 7,
+    "task": "T2"
+  },
+  {
+    "time": 8,
+    "task": "T1"
+  },
+  {
+    "time": 9,
+    "task": "T1"
+  },
+  {
+    "time": 10,
+    "task": "-"
+  },
+  {
+    "time": 11,
+    "task": "T2"
+  },
+  {
+    "time": 12,
+    "task": "T2"
+  },
+  {
+    "time": 13,
+    "task": "T1"
+  },
+  {
+    "time": 14,
+    "task": "T1"
+  }
+]

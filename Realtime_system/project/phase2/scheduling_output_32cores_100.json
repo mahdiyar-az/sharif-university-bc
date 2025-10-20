@@ -1,0 +1,1948 @@
+{
+  "soft_task": [
+    {
+      "id": 30,
+      "execution": 352,
+      "duration": 352,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 31,
+      "execution": 356,
+      "duration": 356,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 32,
+      "execution": 369,
+      "duration": 369,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 33,
+      "execution": 376,
+      "duration": 376,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 34,
+      "execution": 408,
+      "duration": 408,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 35,
+      "execution": 439,
+      "duration": 439,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 36,
+      "execution": 447,
+      "duration": 447,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 37,
+      "execution": 450,
+      "duration": 450,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 38,
+      "execution": 453,
+      "duration": 453,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 39,
+      "execution": 457,
+      "duration": 457,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 40,
+      "execution": 462,
+      "duration": 462,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 41,
+      "execution": 473,
+      "duration": 473,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 42,
+      "execution": 479,
+      "duration": 479,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 43,
+      "execution": 483,
+      "duration": 483,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 44,
+      "execution": 483,
+      "duration": 483,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 45,
+      "execution": 488,
+      "duration": 488,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 46,
+      "execution": 491,
+      "duration": 491,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 47,
+      "execution": 495,
+      "duration": 495,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 48,
+      "execution": 499,
+      "duration": 499,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 49,
+      "execution": 438,
+      "duration": 438,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    }
+  ],
+  "sum_util": 30.987000000000005,
+  "schedulability_metrics": {
+    "system_deadline_miss_rate": 0.0,
+    "total_deadline_misses": 0,
+    "total_instances": 33,
+    "schedulable_cores": 32,
+    "total_cores": 32,
+    "schedulability_ratio": 1.0
+  },
+  "cores": [
+    {
+      "core_id": 0,
+      "sum_util_task": 0.502,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 20,
+          "execution": 251,
+          "duration": 251,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 251,
+          "exec": 251,
+          "task_id": 20
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.502,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 1,
+      "sum_util_task": 0.8380000000000001,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 1,
+          "execution": 166,
+          "duration": 166,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 21,
+          "execution": 253,
+          "duration": 253,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 166,
+          "exec": 166,
+          "task_id": 1
+        },
+        {
+          "start": 166,
+          "end": 419,
+          "exec": 253,
+          "task_id": 21
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.8380000000000001,
+        "deadline_misses": 0,
+        "total_instances": 2,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 2,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [],
+      "schedule": [],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 3,
+      "sum_util_task": 0.592,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 27,
+          "execution": 296,
+          "duration": 296,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 37,
+          "execution": 450,
+          "duration": 450,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 42,
+          "execution": 479,
+          "duration": 479,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 37,
+          "execution": 450,
+          "duration": 450,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 42,
+          "execution": 479,
+          "duration": 479,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 296,
+          "exec": 296,
+          "task_id": 27
+        },
+        {
+          "start": 296,
+          "end": 746,
+          "exec": 450,
+          "task": {
+            "id": 37,
+            "execution": 450,
+            "duration": 450,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 450,
+          "end": 929,
+          "exec": 479,
+          "task": {
+            "id": 42,
+            "execution": 479,
+            "duration": 479,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 296,
+          "end": 746,
+          "exec": 450,
+          "task_id": 37
+        },
+        {
+          "start": 450,
+          "end": 929,
+          "exec": 479,
+          "task_id": 42
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.592,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 4,
+      "sum_util_task": 0.478,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 17,
+          "execution": 239,
+          "duration": 239,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 30,
+          "execution": 352,
+          "duration": 352,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 30,
+          "execution": 352,
+          "duration": 352,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 239,
+          "exec": 239,
+          "task_id": 17
+        },
+        {
+          "start": 239,
+          "end": 591,
+          "exec": 352,
+          "task": {
+            "id": 30,
+            "execution": 352,
+            "duration": 352,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 239,
+          "end": 591,
+          "exec": 352,
+          "task_id": 30
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.478,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 5,
+      "sum_util_task": 0.568,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 25,
+          "execution": 284,
+          "duration": 284,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 284,
+          "exec": 284,
+          "task_id": 25
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.568,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 6,
+      "sum_util_task": 0.388,
+      "hyperperiod": 1000,
+      "tasks": [
+        {
+          "id": 5,
+          "execution": 388,
+          "duration": 388,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 388,
+          "exec": 388,
+          "task_id": 5
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.388,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 7,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [
+        {
+          "id": 34,
+          "execution": 408,
+          "duration": 408,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 34,
+          "execution": 408,
+          "duration": 408,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 408,
+          "exec": 408,
+          "task": {
+            "id": 34,
+            "execution": 408,
+            "duration": 408,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 0,
+          "end": 408,
+          "exec": 408,
+          "task_id": 34
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 8,
+      "sum_util_task": 0.919,
+      "hyperperiod": 1000,
+      "tasks": [
+        {
+          "id": 11,
+          "execution": 447,
+          "duration": 447,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 16,
+          "execution": 236,
+          "duration": 236,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 40,
+          "execution": 462,
+          "duration": 462,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 40,
+          "execution": 462,
+          "duration": 462,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 236,
+          "exec": 236,
+          "task_id": 16
+        },
+        {
+          "start": 236,
+          "end": 683,
+          "exec": 447,
+          "task_id": 11
+        },
+        {
+          "start": 683,
+          "end": 919,
+          "exec": 236,
+          "task_id": 16
+        },
+        {
+          "start": 447,
+          "end": 909,
+          "exec": 462,
+          "task": {
+            "id": 40,
+            "execution": 462,
+            "duration": 462,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 447,
+          "end": 909,
+          "exec": 462,
+          "task_id": 40
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.919,
+        "deadline_misses": 0,
+        "total_instances": 3,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 9,
+      "sum_util_task": 0.452,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 13,
+          "execution": 226,
+          "duration": 226,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 226,
+          "exec": 226,
+          "task_id": 13
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.452,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 10,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [
+        {
+          "id": 43,
+          "execution": 483,
+          "duration": 483,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 49,
+          "execution": 438,
+          "duration": 438,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 43,
+          "execution": 483,
+          "duration": 483,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 49,
+          "execution": 438,
+          "duration": 438,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 483,
+          "exec": 483,
+          "task": {
+            "id": 43,
+            "execution": 483,
+            "duration": 483,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 483,
+          "end": 921,
+          "exec": 438,
+          "task": {
+            "id": 49,
+            "execution": 438,
+            "duration": 438,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 0,
+          "end": 483,
+          "exec": 483,
+          "task_id": 43
+        },
+        {
+          "start": 483,
+          "end": 921,
+          "exec": 438,
+          "task_id": 49
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 11,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [
+        {
+          "id": 38,
+          "execution": 453,
+          "duration": 453,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 41,
+          "execution": 473,
+          "duration": 473,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 38,
+          "execution": 453,
+          "duration": 453,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 41,
+          "execution": 473,
+          "duration": 473,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 453,
+          "exec": 453,
+          "task": {
+            "id": 38,
+            "execution": 453,
+            "duration": 453,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 453,
+          "end": 926,
+          "exec": 473,
+          "task": {
+            "id": 41,
+            "execution": 473,
+            "duration": 473,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 0,
+          "end": 453,
+          "exec": 453,
+          "task_id": 38
+        },
+        {
+          "start": 453,
+          "end": 926,
+          "exec": 473,
+          "task_id": 41
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 12,
+      "sum_util_task": 0.51,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 22,
+          "execution": 255,
+          "duration": 255,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 255,
+          "exec": 255,
+          "task_id": 22
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.51,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 13,
+      "sum_util_task": 0.45,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 12,
+          "execution": 225,
+          "duration": 225,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 225,
+          "exec": 225,
+          "task_id": 12
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.45,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 14,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [],
+      "schedule": [],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 15,
+      "sum_util_task": 0.806,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 3,
+          "execution": 184,
+          "duration": 184,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 10,
+          "execution": 219,
+          "duration": 219,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 184,
+          "exec": 184,
+          "task_id": 3
+        },
+        {
+          "start": 184,
+          "end": 403,
+          "exec": 219,
+          "task_id": 10
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.806,
+        "deadline_misses": 0,
+        "total_instances": 2,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 16,
+      "sum_util_task": 0.484,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 18,
+          "execution": 242,
+          "duration": 242,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 242,
+          "exec": 242,
+          "task_id": 18
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.484,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 17,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [],
+      "schedule": [],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 18,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [
+        {
+          "id": 31,
+          "execution": 356,
+          "duration": 356,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 46,
+          "execution": 491,
+          "duration": 491,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 47,
+          "execution": 495,
+          "duration": 495,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 31,
+          "execution": 356,
+          "duration": 356,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 46,
+          "execution": 491,
+          "duration": 491,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 47,
+          "execution": 495,
+          "duration": 495,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 356,
+          "exec": 356,
+          "task": {
+            "id": 31,
+            "execution": 356,
+            "duration": 356,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 356,
+          "end": 847,
+          "exec": 491,
+          "task": {
+            "id": 46,
+            "execution": 491,
+            "duration": 491,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 491,
+          "end": 986,
+          "exec": 495,
+          "task": {
+            "id": 47,
+            "execution": 495,
+            "duration": 495,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 0,
+          "end": 356,
+          "exec": 356,
+          "task_id": 31
+        },
+        {
+          "start": 356,
+          "end": 847,
+          "exec": 491,
+          "task_id": 46
+        },
+        {
+          "start": 491,
+          "end": 986,
+          "exec": 495,
+          "task_id": 47
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 19,
+      "sum_util_task": 0.588,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 26,
+          "execution": 294,
+          "duration": 294,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 294,
+          "exec": 294,
+          "task_id": 26
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.588,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 20,
+      "sum_util_task": 0.552,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 23,
+          "execution": 276,
+          "duration": 276,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 276,
+          "exec": 276,
+          "task_id": 23
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.552,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 21,
+      "sum_util_task": 0.457,
+      "hyperperiod": 1000,
+      "tasks": [
+        {
+          "id": 14,
+          "execution": 457,
+          "duration": 457,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 33,
+          "execution": 376,
+          "duration": 376,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 33,
+          "execution": 376,
+          "duration": 376,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 457,
+          "exec": 457,
+          "task_id": 14
+        },
+        {
+          "start": 457,
+          "end": 833,
+          "exec": 376,
+          "task": {
+            "id": 33,
+            "execution": 376,
+            "duration": 376,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 457,
+          "end": 833,
+          "exec": 376,
+          "task_id": 33
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.457,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 22,
+      "sum_util_task": 0.604,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 28,
+          "execution": 302,
+          "duration": 302,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 35,
+          "execution": 439,
+          "duration": 439,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 44,
+          "execution": 483,
+          "duration": 483,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 35,
+          "execution": 439,
+          "duration": 439,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 44,
+          "execution": 483,
+          "duration": 483,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 302,
+          "exec": 302,
+          "task_id": 28
+        },
+        {
+          "start": 302,
+          "end": 741,
+          "exec": 439,
+          "task": {
+            "id": 35,
+            "execution": 439,
+            "duration": 439,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 439,
+          "end": 922,
+          "exec": 483,
+          "task": {
+            "id": 44,
+            "execution": 483,
+            "duration": 483,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 302,
+          "end": 741,
+          "exec": 439,
+          "task_id": 35
+        },
+        {
+          "start": 439,
+          "end": 922,
+          "exec": 483,
+          "task_id": 44
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.604,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 23,
+      "sum_util_task": 0.857,
+      "hyperperiod": 1000,
+      "tasks": [
+        {
+          "id": 0,
+          "execution": 219,
+          "duration": 219,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 7,
+          "execution": 419,
+          "duration": 419,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 219,
+          "exec": 219,
+          "task_id": 0
+        },
+        {
+          "start": 219,
+          "end": 638,
+          "exec": 419,
+          "task_id": 7
+        },
+        {
+          "start": 638,
+          "end": 857,
+          "exec": 219,
+          "task_id": 0
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.857,
+        "deadline_misses": 0,
+        "total_instances": 3,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 24,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [
+        {
+          "id": 39,
+          "execution": 457,
+          "duration": 457,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 39,
+          "execution": 457,
+          "duration": 457,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 457,
+          "exec": 457,
+          "task": {
+            "id": 39,
+            "execution": 457,
+            "duration": 457,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 0,
+          "end": 457,
+          "exec": 457,
+          "task_id": 39
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 25,
+      "sum_util_task": 0.932,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 4,
+          "execution": 185,
+          "duration": 185,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 24,
+          "execution": 281,
+          "duration": 281,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 185,
+          "exec": 185,
+          "task_id": 4
+        },
+        {
+          "start": 185,
+          "end": 466,
+          "exec": 281,
+          "task_id": 24
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.932,
+        "deadline_misses": 0,
+        "total_instances": 2,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 26,
+      "sum_util_task": 0.398,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 6,
+          "execution": 199,
+          "duration": 199,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 32,
+          "execution": 369,
+          "duration": 369,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 32,
+          "execution": 369,
+          "duration": 369,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 199,
+          "exec": 199,
+          "task_id": 6
+        },
+        {
+          "start": 199,
+          "end": 568,
+          "exec": 369,
+          "task": {
+            "id": 32,
+            "execution": 369,
+            "duration": 369,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 199,
+          "end": 568,
+          "exec": 369,
+          "task_id": 32
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.398,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 27,
+      "sum_util_task": 0.434,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 9,
+          "execution": 217,
+          "duration": 217,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 48,
+          "execution": 499,
+          "duration": 499,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 48,
+          "execution": 499,
+          "duration": 499,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 217,
+          "exec": 217,
+          "task_id": 9
+        },
+        {
+          "start": 217,
+          "end": 716,
+          "exec": 499,
+          "task": {
+            "id": 48,
+            "execution": 499,
+            "duration": 499,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 217,
+          "end": 716,
+          "exec": 499,
+          "task_id": 48
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.434,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 28,
+      "sum_util_task": 0,
+      "hyperperiod": 0,
+      "tasks": [
+        {
+          "id": 45,
+          "execution": 488,
+          "duration": 488,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 45,
+          "execution": 488,
+          "duration": 488,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 488,
+          "exec": 488,
+          "task": {
+            "id": 45,
+            "execution": 488,
+            "duration": 488,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 0,
+          "end": 488,
+          "exec": 488,
+          "task_id": 45
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0,
+        "deadline_misses": 0,
+        "total_instances": 0,
+        "deadline_miss_rate": 0,
+        "hyperperiod": 0,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 29,
+      "sum_util_task": 0.622,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 29,
+          "execution": 311,
+          "duration": 311,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 36,
+          "execution": 447,
+          "duration": 447,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 36,
+          "execution": 447,
+          "duration": 447,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 311,
+          "exec": 311,
+          "task_id": 29
+        },
+        {
+          "start": 311,
+          "end": 758,
+          "exec": 447,
+          "task": {
+            "id": 36,
+            "execution": 447,
+            "duration": 447,
+            "period": 500,
+            "deadline": 500,
+            "type": "Soft"
+          }
+        },
+        {
+          "start": 311,
+          "end": 758,
+          "exec": 447,
+          "task_id": 36
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.622,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 30,
+      "sum_util_task": 0.798,
+      "hyperperiod": 1000,
+      "tasks": [
+        {
+          "id": 2,
+          "execution": 336,
+          "duration": 336,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 15,
+          "execution": 231,
+          "duration": 231,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 231,
+          "exec": 231,
+          "task_id": 15
+        },
+        {
+          "start": 231,
+          "end": 567,
+          "exec": 336,
+          "task_id": 2
+        },
+        {
+          "start": 567,
+          "end": 798,
+          "exec": 231,
+          "task_id": 15
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.798,
+        "deadline_misses": 0,
+        "total_instances": 3,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 31,
+      "sum_util_task": 0.9279999999999999,
+      "hyperperiod": 500,
+      "tasks": [
+        {
+          "id": 8,
+          "execution": 217,
+          "duration": 217,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 19,
+          "execution": 247,
+          "duration": 247,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 217,
+          "exec": 217,
+          "task_id": 8
+        },
+        {
+          "start": 217,
+          "end": 464,
+          "exec": 247,
+          "task_id": 19
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.9279999999999999,
+        "deadline_misses": 0,
+        "total_instances": 2,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    }
+  ],
+  "drop": []
+}

@@ -1,0 +1,4548 @@
+{
+  "soft_task": [
+    {
+      "id": 48,
+      "execution": 483,
+      "duration": 483,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 47,
+      "execution": 459,
+      "duration": 459,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 46,
+      "execution": 448,
+      "duration": 448,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 49,
+      "execution": 439,
+      "duration": 439,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 45,
+      "execution": 371,
+      "duration": 371,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 44,
+      "execution": 332,
+      "duration": 332,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 43,
+      "execution": 294,
+      "duration": 294,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 41,
+      "execution": 266,
+      "duration": 266,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 42,
+      "execution": 266,
+      "duration": 266,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 40,
+      "execution": 261,
+      "duration": 261,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 39,
+      "execution": 238,
+      "duration": 238,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 38,
+      "execution": 237,
+      "duration": 237,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 37,
+      "execution": 235,
+      "duration": 235,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 36,
+      "execution": 224,
+      "duration": 224,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 35,
+      "execution": 411,
+      "duration": 411,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "Soft"
+    },
+    {
+      "id": 34,
+      "execution": 410,
+      "duration": 410,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "Soft"
+    },
+    {
+      "id": 33,
+      "execution": 183,
+      "duration": 183,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 32,
+      "execution": 181,
+      "duration": 181,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 31,
+      "execution": 176,
+      "duration": 176,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 30,
+      "execution": 168,
+      "duration": 168,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    }
+  ],
+  "scheduled_soft_tasks": [
+    {
+      "id": 48,
+      "execution": 483,
+      "duration": 483,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 47,
+      "execution": 459,
+      "duration": 459,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 46,
+      "execution": 448,
+      "duration": 448,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 49,
+      "execution": 439,
+      "duration": 439,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 45,
+      "execution": 371,
+      "duration": 371,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 44,
+      "execution": 332,
+      "duration": 332,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 43,
+      "execution": 294,
+      "duration": 294,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 41,
+      "execution": 266,
+      "duration": 266,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 42,
+      "execution": 266,
+      "duration": 266,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 40,
+      "execution": 261,
+      "duration": 261,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 39,
+      "execution": 238,
+      "duration": 238,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 38,
+      "execution": 237,
+      "duration": 237,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 37,
+      "execution": 235,
+      "duration": 235,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 36,
+      "execution": 224,
+      "duration": 224,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 35,
+      "execution": 411,
+      "duration": 411,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "Soft"
+    },
+    {
+      "id": 34,
+      "execution": 410,
+      "duration": 410,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "Soft"
+    },
+    {
+      "id": 33,
+      "execution": 183,
+      "duration": 183,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 32,
+      "execution": 181,
+      "duration": 181,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 31,
+      "execution": 176,
+      "duration": 176,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    },
+    {
+      "id": 30,
+      "execution": 168,
+      "duration": 168,
+      "period": 500,
+      "deadline": 500,
+      "type": "Soft"
+    }
+  ],
+  "dropped_soft_tasks": [],
+  "config": {
+    "total_cores": 16,
+    "efficiency": 1.0
+  },
+  "sum_util_task": 15.151272283272283,
+  "sum_util": 15.151272283272283,
+  "schedulability_metrics": {
+    "system_deadline_miss_rate": 0.0,
+    "total_deadline_misses": 0,
+    "total_instances": 550,
+    "schedulable_cores": 16,
+    "total_cores": 16,
+    "schedulability_ratio": 1.0
+  },
+  "tasks": [
+    "{'id': 38, 'execution': 237, 'duration': 237, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 7, 'execution': 226, 'duration': 226, 'period': 3500, 'deadline': 3500, 'type': 'Hard'}",
+    "{'id': 34, 'execution': 410, 'duration': 410, 'period': 1000, 'deadline': 1000, 'type': 'Soft'}",
+    "{'id': 37, 'execution': 235, 'duration': 235, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 0, 'execution': 219, 'duration': 219, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 45, 'execution': 371, 'duration': 371, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 29, 'execution': 330, 'duration': 330, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 22, 'execution': 226, 'duration': 226, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 47, 'execution': 459, 'duration': 459, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 39, 'execution': 238, 'duration': 238, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 40, 'execution': 261, 'duration': 261, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 36, 'execution': 224, 'duration': 224, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 8, 'execution': 174, 'duration': 174, 'period': 2500, 'deadline': 2500, 'type': 'Hard'}",
+    "{'id': 17, 'execution': 72, 'duration': 72, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 30, 'execution': 168, 'duration': 168, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 20, 'execution': 86, 'duration': 86, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 41, 'execution': 266, 'duration': 266, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 9, 'execution': 362, 'duration': 362, 'period': 5000, 'deadline': 5000, 'type': 'Hard'}",
+    "{'id': 15, 'execution': 140, 'duration': 140, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 26, 'execution': 143, 'duration': 143, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 3, 'execution': 227, 'duration': 227, 'period': 10500, 'deadline': 10500, 'type': 'Hard'}",
+    "{'id': 35, 'execution': 411, 'duration': 411, 'period': 1000, 'deadline': 1000, 'type': 'Soft'}",
+    "{'id': 42, 'execution': 266, 'duration': 266, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 43, 'execution': 294, 'duration': 294, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 11, 'execution': 286, 'duration': 286, 'period': 3000, 'deadline': 3000, 'type': 'Hard'}",
+    "{'id': 46, 'execution': 448, 'duration': 448, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 27, 'execution': 143, 'duration': 143, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 28, 'execution': 298, 'duration': 298, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 1, 'execution': 154, 'duration': 154, 'period': 26000, 'deadline': 26000, 'type': 'Hard'}",
+    "{'id': 25, 'execution': 132, 'duration': 132, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 12, 'execution': 97, 'duration': 97, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 33, 'execution': 183, 'duration': 183, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 13, 'execution': 336, 'duration': 336, 'period': 3000, 'deadline': 3000, 'type': 'Hard'}",
+    "{'id': 21, 'execution': 189, 'duration': 189, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 10, 'execution': 374, 'duration': 374, 'period': 5000, 'deadline': 5000, 'type': 'Hard'}",
+    "{'id': 14, 'execution': 330, 'duration': 330, 'period': 2500, 'deadline': 2500, 'type': 'Hard'}",
+    "{'id': 23, 'execution': 115, 'duration': 115, 'period': 500, 'deadline': 500, 'type': 'Hard'}",
+    "{'id': 4, 'execution': 375, 'duration': 375, 'period': 13500, 'deadline': 13500, 'type': 'Hard'}",
+    "{'id': 44, 'execution': 332, 'duration': 332, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 32, 'execution': 181, 'duration': 181, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 18, 'execution': 324, 'duration': 324, 'period': 2000, 'deadline': 2000, 'type': 'Hard'}",
+    "{'id': 16, 'execution': 352, 'duration': 352, 'period': 2500, 'deadline': 2500, 'type': 'Hard'}",
+    "{'id': 31, 'execution': 176, 'duration': 176, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 2, 'execution': 35, 'duration': 35, 'period': 3000, 'deadline': 3000, 'type': 'Hard'}",
+    "{'id': 24, 'execution': 261, 'duration': 261, 'period': 1000, 'deadline': 1000, 'type': 'Hard'}",
+    "{'id': 5, 'execution': 376, 'duration': 376, 'period': 7000, 'deadline': 7000, 'type': 'Hard'}",
+    "{'id': 49, 'execution': 439, 'duration': 439, 'period': 500, 'deadline': 500, 'type': 'Soft'}",
+    "{'id': 6, 'execution': 141, 'duration': 141, 'period': 2500, 'deadline': 2500, 'type': 'Hard'}",
+    "{'id': 19, 'execution': 247, 'duration': 247, 'period': 1500, 'deadline': 1500, 'type': 'Hard'}",
+    "{'id': 48, 'execution': 483, 'duration': 483, 'period': 500, 'deadline': 500, 'type': 'Soft'}"
+  ],
+  "cores": [
+    {
+      "core_id": 0,
+      "sum_util_task": 0.438,
+      "tasks": [
+        {
+          "id": 0,
+          "execution": 219,
+          "duration": 219,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 42,
+          "execution": 266,
+          "duration": 266,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 219,
+          "exec": 219,
+          "task_id": 0
+        },
+        {
+          "start": 219,
+          "end": 485,
+          "exec": 266
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.438,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 1,
+      "sum_util_task": 0.33,
+      "tasks": [
+        {
+          "id": 29,
+          "execution": 330,
+          "duration": 330,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 36,
+          "execution": 224,
+          "duration": 224,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 35,
+          "execution": 411,
+          "duration": 411,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 330,
+          "exec": 330,
+          "task_id": 29
+        },
+        {
+          "start": 330,
+          "end": 554,
+          "exec": 224
+        },
+        {
+          "start": 554,
+          "end": 965,
+          "exec": 411
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.33,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 2,
+      "sum_util_task": 0.298,
+      "tasks": [
+        {
+          "id": 28,
+          "execution": 298,
+          "duration": 298,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 37,
+          "execution": 235,
+          "duration": 235,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 32,
+          "execution": 181,
+          "duration": 181,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 31,
+          "execution": 176,
+          "duration": 176,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 298,
+          "exec": 298,
+          "task_id": 28
+        },
+        {
+          "start": 298,
+          "end": 533,
+          "exec": 235
+        },
+        {
+          "start": 533,
+          "end": 714,
+          "exec": 181
+        },
+        {
+          "start": 714,
+          "end": 890,
+          "exec": 176
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.298,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 3,
+      "sum_util_task": 0.286,
+      "tasks": [
+        {
+          "id": 26,
+          "execution": 143,
+          "duration": 143,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 43,
+          "execution": 294,
+          "duration": 294,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 143,
+          "exec": 143,
+          "task_id": 26
+        },
+        {
+          "start": 143,
+          "end": 437,
+          "exec": 294
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.286,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 4,
+      "sum_util_task": 0.286,
+      "tasks": [
+        {
+          "id": 27,
+          "execution": 143,
+          "duration": 143,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 41,
+          "execution": 266,
+          "duration": 266,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 143,
+          "exec": 143,
+          "task_id": 27
+        },
+        {
+          "start": 143,
+          "end": 409,
+          "exec": 266
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.286,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 5,
+      "sum_util_task": 0.264,
+      "tasks": [
+        {
+          "id": 25,
+          "execution": 132,
+          "duration": 132,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 44,
+          "execution": 332,
+          "duration": 332,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 132,
+          "exec": 132,
+          "task_id": 25
+        },
+        {
+          "start": 132,
+          "end": 464,
+          "exec": 332
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.264,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 6,
+      "sum_util_task": 0.261,
+      "tasks": [
+        {
+          "id": 24,
+          "execution": 261,
+          "duration": 261,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 49,
+          "execution": 439,
+          "duration": 439,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 261,
+          "exec": 261,
+          "task_id": 24
+        },
+        {
+          "start": 261,
+          "end": 700,
+          "exec": 439
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.261,
+        "deadline_misses": 0,
+        "total_instances": 1,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 1000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 7,
+      "sum_util_task": 0.2864,
+      "tasks": [
+        {
+          "id": 23,
+          "execution": 115,
+          "duration": 115,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 6,
+          "execution": 141,
+          "duration": 141,
+          "period": 2500,
+          "deadline": 2500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 40,
+          "execution": 261,
+          "duration": 261,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 38,
+          "execution": 237,
+          "duration": 237,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 115,
+          "exec": 115,
+          "task_id": 23
+        },
+        {
+          "start": 115,
+          "end": 256,
+          "exec": 141,
+          "task_id": 6
+        },
+        {
+          "start": 256,
+          "end": 493,
+          "exec": 237
+        },
+        {
+          "start": 500,
+          "end": 615,
+          "exec": 115,
+          "task_id": 23
+        },
+        {
+          "start": 615,
+          "end": 876,
+          "exec": 261
+        },
+        {
+          "start": 1000,
+          "end": 1115,
+          "exec": 115,
+          "task_id": 23
+        },
+        {
+          "start": 1500,
+          "end": 1615,
+          "exec": 115,
+          "task_id": 23
+        },
+        {
+          "start": 2000,
+          "end": 2115,
+          "exec": 115,
+          "task_id": 23
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2864,
+        "deadline_misses": 0,
+        "total_instances": 6,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 2500,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 8,
+      "sum_util_task": 0.2905714285714286,
+      "tasks": [
+        {
+          "id": 22,
+          "execution": 226,
+          "duration": 226,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 7,
+          "execution": 226,
+          "duration": 226,
+          "period": 3500,
+          "deadline": 3500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 47,
+          "execution": 459,
+          "duration": 459,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 226,
+          "exec": 226,
+          "task_id": 22
+        },
+        {
+          "start": 226,
+          "end": 452,
+          "exec": 226,
+          "task_id": 7
+        },
+        {
+          "start": 452,
+          "end": 911,
+          "exec": 459
+        },
+        {
+          "start": 1000,
+          "end": 1226,
+          "exec": 226,
+          "task_id": 22
+        },
+        {
+          "start": 2000,
+          "end": 2226,
+          "exec": 226,
+          "task_id": 22
+        },
+        {
+          "start": 3000,
+          "end": 3226,
+          "exec": 226,
+          "task_id": 22
+        },
+        {
+          "start": 3500,
+          "end": 3726,
+          "exec": 226,
+          "task_id": 7
+        },
+        {
+          "start": 4000,
+          "end": 4226,
+          "exec": 226,
+          "task_id": 22
+        },
+        {
+          "start": 5000,
+          "end": 5226,
+          "exec": 226,
+          "task_id": 22
+        },
+        {
+          "start": 6000,
+          "end": 6226,
+          "exec": 226,
+          "task_id": 22
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2905714285714286,
+        "deadline_misses": 0,
+        "total_instances": 9,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 7000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 9,
+      "sum_util_task": 0.2586,
+      "tasks": [
+        {
+          "id": 21,
+          "execution": 189,
+          "duration": 189,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 8,
+          "execution": 174,
+          "duration": 174,
+          "period": 2500,
+          "deadline": 2500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 46,
+          "execution": 448,
+          "duration": 448,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        },
+        {
+          "id": 33,
+          "execution": 183,
+          "duration": 183,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 189,
+          "exec": 189,
+          "task_id": 21
+        },
+        {
+          "start": 189,
+          "end": 363,
+          "exec": 174,
+          "task_id": 8
+        },
+        {
+          "start": 363,
+          "end": 811,
+          "exec": 448
+        },
+        {
+          "start": 811,
+          "end": 994,
+          "exec": 183
+        },
+        {
+          "start": 1000,
+          "end": 1189,
+          "exec": 189,
+          "task_id": 21
+        },
+        {
+          "start": 2000,
+          "end": 2189,
+          "exec": 189,
+          "task_id": 21
+        },
+        {
+          "start": 2500,
+          "end": 2674,
+          "exec": 174,
+          "task_id": 8
+        },
+        {
+          "start": 3000,
+          "end": 3189,
+          "exec": 189,
+          "task_id": 21
+        },
+        {
+          "start": 4000,
+          "end": 4189,
+          "exec": 189,
+          "task_id": 21
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2586,
+        "deadline_misses": 0,
+        "total_instances": 7,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 5000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 10,
+      "sum_util_task": 0.2660190476190476,
+      "tasks": [
+        {
+          "id": 20,
+          "execution": 86,
+          "duration": 86,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 9,
+          "execution": 362,
+          "duration": 362,
+          "period": 5000,
+          "deadline": 5000,
+          "type": "Hard"
+        },
+        {
+          "id": 3,
+          "execution": 227,
+          "duration": 227,
+          "period": 10500,
+          "deadline": 10500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 39,
+          "execution": 238,
+          "duration": 238,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 86,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 86,
+          "end": 448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 448,
+          "end": 500,
+          "exec": 52,
+          "task_id": 3
+        },
+        {
+          "start": 500,
+          "end": 586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 586,
+          "end": 761,
+          "exec": 175,
+          "task_id": 3
+        },
+        {
+          "start": 761,
+          "end": 999,
+          "exec": 238
+        },
+        {
+          "start": 1000,
+          "end": 1086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 1500,
+          "end": 1586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 2000,
+          "end": 2086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 2500,
+          "end": 2586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 3000,
+          "end": 3086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 3500,
+          "end": 3586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 4000,
+          "end": 4086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 4500,
+          "end": 4586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 5000,
+          "end": 5086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 5086,
+          "end": 5448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 5500,
+          "end": 5586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 6000,
+          "end": 6086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 6500,
+          "end": 6586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 7000,
+          "end": 7086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 7500,
+          "end": 7586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 8000,
+          "end": 8086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 8500,
+          "end": 8586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 9000,
+          "end": 9086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 9500,
+          "end": 9586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 10000,
+          "end": 10086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 10086,
+          "end": 10448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 10500,
+          "end": 10586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 10586,
+          "end": 10813,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 11000,
+          "end": 11086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 11500,
+          "end": 11586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 12000,
+          "end": 12086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 12500,
+          "end": 12586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 13000,
+          "end": 13086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 13500,
+          "end": 13586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 14000,
+          "end": 14086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 14500,
+          "end": 14586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 15000,
+          "end": 15086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 15086,
+          "end": 15448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 15500,
+          "end": 15586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 16000,
+          "end": 16086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 16500,
+          "end": 16586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 17000,
+          "end": 17086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 17500,
+          "end": 17586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 18000,
+          "end": 18086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 18500,
+          "end": 18586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 19000,
+          "end": 19086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 19500,
+          "end": 19586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 20000,
+          "end": 20086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 20086,
+          "end": 20448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 20500,
+          "end": 20586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 21000,
+          "end": 21086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 21086,
+          "end": 21313,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 21500,
+          "end": 21586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 22000,
+          "end": 22086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 22500,
+          "end": 22586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 23000,
+          "end": 23086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 23500,
+          "end": 23586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 24000,
+          "end": 24086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 24500,
+          "end": 24586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 25000,
+          "end": 25086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 25086,
+          "end": 25448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 25500,
+          "end": 25586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 26000,
+          "end": 26086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 26500,
+          "end": 26586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 27000,
+          "end": 27086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 27500,
+          "end": 27586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 28000,
+          "end": 28086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 28500,
+          "end": 28586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 29000,
+          "end": 29086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 29500,
+          "end": 29586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 30000,
+          "end": 30086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 30086,
+          "end": 30448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 30500,
+          "end": 30586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 31000,
+          "end": 31086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 31500,
+          "end": 31586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 31586,
+          "end": 31813,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 32000,
+          "end": 32086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 32500,
+          "end": 32586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 33000,
+          "end": 33086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 33500,
+          "end": 33586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 34000,
+          "end": 34086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 34500,
+          "end": 34586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 35000,
+          "end": 35086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 35086,
+          "end": 35448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 35500,
+          "end": 35586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 36000,
+          "end": 36086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 36500,
+          "end": 36586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 37000,
+          "end": 37086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 37500,
+          "end": 37586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 38000,
+          "end": 38086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 38500,
+          "end": 38586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 39000,
+          "end": 39086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 39500,
+          "end": 39586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 40000,
+          "end": 40086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 40086,
+          "end": 40448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 40500,
+          "end": 40586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 41000,
+          "end": 41086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 41500,
+          "end": 41586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 42000,
+          "end": 42086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 42086,
+          "end": 42313,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 42500,
+          "end": 42586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 43000,
+          "end": 43086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 43500,
+          "end": 43586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 44000,
+          "end": 44086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 44500,
+          "end": 44586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 45000,
+          "end": 45086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 45086,
+          "end": 45448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 45500,
+          "end": 45586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 46000,
+          "end": 46086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 46500,
+          "end": 46586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 47000,
+          "end": 47086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 47500,
+          "end": 47586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 48000,
+          "end": 48086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 48500,
+          "end": 48586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 49000,
+          "end": 49086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 49500,
+          "end": 49586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 50000,
+          "end": 50086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 50086,
+          "end": 50448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 50500,
+          "end": 50586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 51000,
+          "end": 51086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 51500,
+          "end": 51586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 52000,
+          "end": 52086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 52500,
+          "end": 52586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 52586,
+          "end": 52813,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 53000,
+          "end": 53086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 53500,
+          "end": 53586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 54000,
+          "end": 54086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 54500,
+          "end": 54586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 55000,
+          "end": 55086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 55086,
+          "end": 55448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 55500,
+          "end": 55586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 56000,
+          "end": 56086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 56500,
+          "end": 56586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 57000,
+          "end": 57086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 57500,
+          "end": 57586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 58000,
+          "end": 58086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 58500,
+          "end": 58586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 59000,
+          "end": 59086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 59500,
+          "end": 59586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 60000,
+          "end": 60086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 60086,
+          "end": 60448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 60500,
+          "end": 60586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 61000,
+          "end": 61086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 61500,
+          "end": 61586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 62000,
+          "end": 62086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 62500,
+          "end": 62586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 63000,
+          "end": 63086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 63086,
+          "end": 63313,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 63500,
+          "end": 63586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 64000,
+          "end": 64086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 64500,
+          "end": 64586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 65000,
+          "end": 65086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 65086,
+          "end": 65448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 65500,
+          "end": 65586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 66000,
+          "end": 66086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 66500,
+          "end": 66586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 67000,
+          "end": 67086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 67500,
+          "end": 67586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 68000,
+          "end": 68086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 68500,
+          "end": 68586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 69000,
+          "end": 69086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 69500,
+          "end": 69586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 70000,
+          "end": 70086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 70086,
+          "end": 70448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 70500,
+          "end": 70586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 71000,
+          "end": 71086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 71500,
+          "end": 71586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 72000,
+          "end": 72086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 72500,
+          "end": 72586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 73000,
+          "end": 73086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 73500,
+          "end": 73586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 73586,
+          "end": 73813,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 74000,
+          "end": 74086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 74500,
+          "end": 74586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 75000,
+          "end": 75086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 75086,
+          "end": 75448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 75500,
+          "end": 75586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 76000,
+          "end": 76086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 76500,
+          "end": 76586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 77000,
+          "end": 77086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 77500,
+          "end": 77586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 78000,
+          "end": 78086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 78500,
+          "end": 78586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 79000,
+          "end": 79086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 79500,
+          "end": 79586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 80000,
+          "end": 80086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 80086,
+          "end": 80448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 80500,
+          "end": 80586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 81000,
+          "end": 81086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 81500,
+          "end": 81586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 82000,
+          "end": 82086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 82500,
+          "end": 82586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 83000,
+          "end": 83086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 83500,
+          "end": 83586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 84000,
+          "end": 84086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 84086,
+          "end": 84313,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 84500,
+          "end": 84586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 85000,
+          "end": 85086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 85086,
+          "end": 85448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 85500,
+          "end": 85586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 86000,
+          "end": 86086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 86500,
+          "end": 86586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 87000,
+          "end": 87086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 87500,
+          "end": 87586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 88000,
+          "end": 88086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 88500,
+          "end": 88586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 89000,
+          "end": 89086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 89500,
+          "end": 89586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 90000,
+          "end": 90086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 90086,
+          "end": 90448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 90500,
+          "end": 90586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 91000,
+          "end": 91086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 91500,
+          "end": 91586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 92000,
+          "end": 92086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 92500,
+          "end": 92586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 93000,
+          "end": 93086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 93500,
+          "end": 93586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 94000,
+          "end": 94086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 94500,
+          "end": 94586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 94586,
+          "end": 94813,
+          "exec": 227,
+          "task_id": 3
+        },
+        {
+          "start": 95000,
+          "end": 95086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 95086,
+          "end": 95448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 95500,
+          "end": 95586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 96000,
+          "end": 96086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 96500,
+          "end": 96586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 97000,
+          "end": 97086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 97500,
+          "end": 97586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 98000,
+          "end": 98086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 98500,
+          "end": 98586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 99000,
+          "end": 99086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 99500,
+          "end": 99586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 100000,
+          "end": 100086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 100086,
+          "end": 100448,
+          "exec": 362,
+          "task_id": 9
+        },
+        {
+          "start": 100500,
+          "end": 100586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 101000,
+          "end": 101086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 101500,
+          "end": 101586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 102000,
+          "end": 102086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 102500,
+          "end": 102586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 103000,
+          "end": 103086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 103500,
+          "end": 103586,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 104000,
+          "end": 104086,
+          "exec": 86,
+          "task_id": 20
+        },
+        {
+          "start": 104500,
+          "end": 104586,
+          "exec": 86,
+          "task_id": 20
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2660190476190476,
+        "deadline_misses": 0,
+        "total_instances": 241,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 105000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 11,
+      "sum_util_task": 0.2931809523809524,
+      "tasks": [
+        {
+          "id": 19,
+          "execution": 247,
+          "duration": 247,
+          "period": 1500,
+          "deadline": 1500,
+          "type": "Hard"
+        },
+        {
+          "id": 10,
+          "execution": 374,
+          "duration": 374,
+          "period": 5000,
+          "deadline": 5000,
+          "type": "Hard"
+        },
+        {
+          "id": 5,
+          "execution": 376,
+          "duration": 376,
+          "period": 7000,
+          "deadline": 7000,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 34,
+          "execution": 410,
+          "duration": 410,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 247,
+          "end": 621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 621,
+          "end": 997,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 997,
+          "end": 1407,
+          "exec": 410
+        },
+        {
+          "start": 1500,
+          "end": 1747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 3000,
+          "end": 3247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 4500,
+          "end": 4747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 5000,
+          "end": 5374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 6000,
+          "end": 6247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 7000,
+          "end": 7376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 7500,
+          "end": 7747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 9000,
+          "end": 9247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 10000,
+          "end": 10374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 10500,
+          "end": 10747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 12000,
+          "end": 12247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 13500,
+          "end": 13747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 14000,
+          "end": 14376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 15000,
+          "end": 15247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 15247,
+          "end": 15621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 16500,
+          "end": 16747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 18000,
+          "end": 18247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 19500,
+          "end": 19747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 20000,
+          "end": 20374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 21000,
+          "end": 21247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 21247,
+          "end": 21623,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 22500,
+          "end": 22747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 24000,
+          "end": 24247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 25000,
+          "end": 25374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 25500,
+          "end": 25747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 27000,
+          "end": 27247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 28000,
+          "end": 28376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 28500,
+          "end": 28747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 30000,
+          "end": 30247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 30247,
+          "end": 30621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 31500,
+          "end": 31747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 33000,
+          "end": 33247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 34500,
+          "end": 34747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 35000,
+          "end": 35374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 35374,
+          "end": 35750,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 36000,
+          "end": 36247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 37500,
+          "end": 37747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 39000,
+          "end": 39247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 40000,
+          "end": 40374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 40500,
+          "end": 40747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 42000,
+          "end": 42247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 42247,
+          "end": 42623,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 43500,
+          "end": 43747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 45000,
+          "end": 45247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 45247,
+          "end": 45621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 46500,
+          "end": 46747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 48000,
+          "end": 48247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 49000,
+          "end": 49376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 49500,
+          "end": 49747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 50000,
+          "end": 50374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 51000,
+          "end": 51247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 52500,
+          "end": 52747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 54000,
+          "end": 54247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 55000,
+          "end": 55374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 55500,
+          "end": 55747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 56000,
+          "end": 56376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 57000,
+          "end": 57247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 58500,
+          "end": 58747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 60000,
+          "end": 60247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 60247,
+          "end": 60621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 61500,
+          "end": 61747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 63000,
+          "end": 63247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 63247,
+          "end": 63623,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 64500,
+          "end": 64747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 65000,
+          "end": 65374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 66000,
+          "end": 66247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 67500,
+          "end": 67747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 69000,
+          "end": 69247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 70000,
+          "end": 70374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 70374,
+          "end": 70500,
+          "exec": 126,
+          "task_id": 5
+        },
+        {
+          "start": 70500,
+          "end": 70747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 70747,
+          "end": 70997,
+          "exec": 250,
+          "task_id": 5
+        },
+        {
+          "start": 72000,
+          "end": 72247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 73500,
+          "end": 73747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 75000,
+          "end": 75247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 75247,
+          "end": 75621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 76500,
+          "end": 76747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 77000,
+          "end": 77376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 78000,
+          "end": 78247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 79500,
+          "end": 79747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 80000,
+          "end": 80374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 81000,
+          "end": 81247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 82500,
+          "end": 82747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 84000,
+          "end": 84247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 84247,
+          "end": 84623,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 85000,
+          "end": 85374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 85500,
+          "end": 85747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 87000,
+          "end": 87247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 88500,
+          "end": 88747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 90000,
+          "end": 90247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 90247,
+          "end": 90621,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 91000,
+          "end": 91376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 91500,
+          "end": 91747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 93000,
+          "end": 93247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 94500,
+          "end": 94747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 95000,
+          "end": 95374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 96000,
+          "end": 96247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 97500,
+          "end": 97747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 98000,
+          "end": 98376,
+          "exec": 376,
+          "task_id": 5
+        },
+        {
+          "start": 99000,
+          "end": 99247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 100000,
+          "end": 100374,
+          "exec": 374,
+          "task_id": 10
+        },
+        {
+          "start": 100500,
+          "end": 100747,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 102000,
+          "end": 102247,
+          "exec": 247,
+          "task_id": 19
+        },
+        {
+          "start": 103500,
+          "end": 103747,
+          "exec": 247,
+          "task_id": 19
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2931809523809524,
+        "deadline_misses": 0,
+        "total_instances": 106,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 105000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 12,
+      "sum_util_task": 0.2632564102564103,
+      "tasks": [
+        {
+          "id": 18,
+          "execution": 324,
+          "duration": 324,
+          "period": 2000,
+          "deadline": 2000,
+          "type": "Hard"
+        },
+        {
+          "id": 11,
+          "execution": 286,
+          "duration": 286,
+          "period": 3000,
+          "deadline": 3000,
+          "type": "Hard"
+        },
+        {
+          "id": 1,
+          "execution": 154,
+          "duration": 154,
+          "period": 26000,
+          "deadline": 26000,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 30,
+          "execution": 168,
+          "duration": 168,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 324,
+          "end": 610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 610,
+          "end": 764,
+          "exec": 154,
+          "task_id": 1
+        },
+        {
+          "start": 764,
+          "end": 932,
+          "exec": 168
+        },
+        {
+          "start": 2000,
+          "end": 2324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 3000,
+          "end": 3286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 4000,
+          "end": 4324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 6000,
+          "end": 6324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 6324,
+          "end": 6610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 8000,
+          "end": 8324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 9000,
+          "end": 9286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 10000,
+          "end": 10324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 12000,
+          "end": 12324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 12324,
+          "end": 12610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 14000,
+          "end": 14324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 15000,
+          "end": 15286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 16000,
+          "end": 16324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 18000,
+          "end": 18324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 18324,
+          "end": 18610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 20000,
+          "end": 20324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 21000,
+          "end": 21286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 22000,
+          "end": 22324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 24000,
+          "end": 24324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 24324,
+          "end": 24610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 26000,
+          "end": 26324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 26324,
+          "end": 26478,
+          "exec": 154,
+          "task_id": 1
+        },
+        {
+          "start": 27000,
+          "end": 27286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 28000,
+          "end": 28324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 30000,
+          "end": 30324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 30324,
+          "end": 30610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 32000,
+          "end": 32324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 33000,
+          "end": 33286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 34000,
+          "end": 34324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 36000,
+          "end": 36324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 36324,
+          "end": 36610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 38000,
+          "end": 38324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 39000,
+          "end": 39286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 40000,
+          "end": 40324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 42000,
+          "end": 42324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 42324,
+          "end": 42610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 44000,
+          "end": 44324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 45000,
+          "end": 45286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 46000,
+          "end": 46324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 48000,
+          "end": 48324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 48324,
+          "end": 48610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 50000,
+          "end": 50324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 51000,
+          "end": 51286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 52000,
+          "end": 52324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 52324,
+          "end": 52478,
+          "exec": 154,
+          "task_id": 1
+        },
+        {
+          "start": 54000,
+          "end": 54324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 54324,
+          "end": 54610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 56000,
+          "end": 56324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 57000,
+          "end": 57286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 58000,
+          "end": 58324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 60000,
+          "end": 60324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 60324,
+          "end": 60610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 62000,
+          "end": 62324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 63000,
+          "end": 63286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 64000,
+          "end": 64324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 66000,
+          "end": 66324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 66324,
+          "end": 66610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 68000,
+          "end": 68324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 69000,
+          "end": 69286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 70000,
+          "end": 70324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 72000,
+          "end": 72324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 72324,
+          "end": 72610,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 74000,
+          "end": 74324,
+          "exec": 324,
+          "task_id": 18
+        },
+        {
+          "start": 75000,
+          "end": 75286,
+          "exec": 286,
+          "task_id": 11
+        },
+        {
+          "start": 76000,
+          "end": 76324,
+          "exec": 324,
+          "task_id": 18
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2632564102564103,
+        "deadline_misses": 0,
+        "total_instances": 68,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 78000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 13,
+      "sum_util_task": 0.2687777777777778,
+      "tasks": [
+        {
+          "id": 17,
+          "execution": 72,
+          "duration": 72,
+          "period": 500,
+          "deadline": 500,
+          "type": "Hard"
+        },
+        {
+          "id": 12,
+          "execution": 97,
+          "duration": 97,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 4,
+          "execution": 375,
+          "duration": 375,
+          "period": 13500,
+          "deadline": 13500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 45,
+          "execution": 371,
+          "duration": 371,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 72,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 72,
+          "end": 169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 169,
+          "end": 500,
+          "exec": 331,
+          "task_id": 4
+        },
+        {
+          "start": 500,
+          "end": 572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 572,
+          "end": 616,
+          "exec": 44,
+          "task_id": 4
+        },
+        {
+          "start": 616,
+          "end": 987,
+          "exec": 371
+        },
+        {
+          "start": 1000,
+          "end": 1072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 1072,
+          "end": 1169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 1500,
+          "end": 1572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 2000,
+          "end": 2072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 2072,
+          "end": 2169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 2500,
+          "end": 2572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 3000,
+          "end": 3072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 3072,
+          "end": 3169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 3500,
+          "end": 3572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 4000,
+          "end": 4072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 4072,
+          "end": 4169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 4500,
+          "end": 4572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 5000,
+          "end": 5072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 5072,
+          "end": 5169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 5500,
+          "end": 5572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 6000,
+          "end": 6072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 6072,
+          "end": 6169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 6500,
+          "end": 6572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 7000,
+          "end": 7072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 7072,
+          "end": 7169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 7500,
+          "end": 7572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 8000,
+          "end": 8072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 8072,
+          "end": 8169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 8500,
+          "end": 8572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 9000,
+          "end": 9072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 9072,
+          "end": 9169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 9500,
+          "end": 9572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 10000,
+          "end": 10072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 10072,
+          "end": 10169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 10500,
+          "end": 10572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 11000,
+          "end": 11072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 11072,
+          "end": 11169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 11500,
+          "end": 11572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 12000,
+          "end": 12072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 12072,
+          "end": 12169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 12500,
+          "end": 12572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 13000,
+          "end": 13072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 13072,
+          "end": 13169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 13500,
+          "end": 13572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 13572,
+          "end": 13947,
+          "exec": 375,
+          "task_id": 4
+        },
+        {
+          "start": 14000,
+          "end": 14072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 14072,
+          "end": 14169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 14500,
+          "end": 14572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 15000,
+          "end": 15072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 15072,
+          "end": 15169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 15500,
+          "end": 15572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 16000,
+          "end": 16072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 16072,
+          "end": 16169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 16500,
+          "end": 16572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 17000,
+          "end": 17072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 17072,
+          "end": 17169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 17500,
+          "end": 17572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 18000,
+          "end": 18072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 18072,
+          "end": 18169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 18500,
+          "end": 18572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 19000,
+          "end": 19072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 19072,
+          "end": 19169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 19500,
+          "end": 19572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 20000,
+          "end": 20072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 20072,
+          "end": 20169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 20500,
+          "end": 20572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 21000,
+          "end": 21072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 21072,
+          "end": 21169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 21500,
+          "end": 21572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 22000,
+          "end": 22072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 22072,
+          "end": 22169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 22500,
+          "end": 22572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 23000,
+          "end": 23072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 23072,
+          "end": 23169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 23500,
+          "end": 23572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 24000,
+          "end": 24072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 24072,
+          "end": 24169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 24500,
+          "end": 24572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 25000,
+          "end": 25072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 25072,
+          "end": 25169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 25500,
+          "end": 25572,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 26000,
+          "end": 26072,
+          "exec": 72,
+          "task_id": 17
+        },
+        {
+          "start": 26072,
+          "end": 26169,
+          "exec": 97,
+          "task_id": 12
+        },
+        {
+          "start": 26500,
+          "end": 26572,
+          "exec": 72,
+          "task_id": 17
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2687777777777778,
+        "deadline_misses": 0,
+        "total_instances": 83,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 27000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 14,
+      "sum_util_task": 0.2644666666666667,
+      "tasks": [
+        {
+          "id": 16,
+          "execution": 352,
+          "duration": 352,
+          "period": 2500,
+          "deadline": 2500,
+          "type": "Hard"
+        },
+        {
+          "id": 13,
+          "execution": 336,
+          "duration": 336,
+          "period": 3000,
+          "deadline": 3000,
+          "type": "Hard"
+        },
+        {
+          "id": 2,
+          "execution": 35,
+          "duration": 35,
+          "period": 3000,
+          "deadline": 3000,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 352,
+          "exec": 352,
+          "task_id": 16
+        },
+        {
+          "start": 352,
+          "end": 688,
+          "exec": 336,
+          "task_id": 13
+        },
+        {
+          "start": 688,
+          "end": 723,
+          "exec": 35,
+          "task_id": 2
+        },
+        {
+          "start": 2500,
+          "end": 2852,
+          "exec": 352,
+          "task_id": 16
+        },
+        {
+          "start": 3000,
+          "end": 3336,
+          "exec": 336,
+          "task_id": 13
+        },
+        {
+          "start": 3336,
+          "end": 3371,
+          "exec": 35,
+          "task_id": 2
+        },
+        {
+          "start": 5000,
+          "end": 5352,
+          "exec": 352,
+          "task_id": 16
+        },
+        {
+          "start": 6000,
+          "end": 6336,
+          "exec": 336,
+          "task_id": 13
+        },
+        {
+          "start": 6336,
+          "end": 6371,
+          "exec": 35,
+          "task_id": 2
+        },
+        {
+          "start": 7500,
+          "end": 7852,
+          "exec": 352,
+          "task_id": 16
+        },
+        {
+          "start": 9000,
+          "end": 9336,
+          "exec": 336,
+          "task_id": 13
+        },
+        {
+          "start": 9336,
+          "end": 9371,
+          "exec": 35,
+          "task_id": 2
+        },
+        {
+          "start": 10000,
+          "end": 10352,
+          "exec": 352,
+          "task_id": 16
+        },
+        {
+          "start": 12000,
+          "end": 12336,
+          "exec": 336,
+          "task_id": 13
+        },
+        {
+          "start": 12336,
+          "end": 12371,
+          "exec": 35,
+          "task_id": 2
+        },
+        {
+          "start": 12500,
+          "end": 12852,
+          "exec": 352,
+          "task_id": 16
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.2644666666666667,
+        "deadline_misses": 0,
+        "total_instances": 16,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 15000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    },
+    {
+      "core_id": 15,
+      "sum_util_task": 0.272,
+      "tasks": [
+        {
+          "id": 15,
+          "execution": 140,
+          "duration": 140,
+          "period": 1000,
+          "deadline": 1000,
+          "type": "Hard"
+        },
+        {
+          "id": 14,
+          "execution": 330,
+          "duration": 330,
+          "period": 2500,
+          "deadline": 2500,
+          "type": "Hard"
+        }
+      ],
+      "soft_tasks": [
+        {
+          "id": 48,
+          "execution": 483,
+          "duration": 483,
+          "period": 500,
+          "deadline": 500,
+          "type": "Soft"
+        }
+      ],
+      "schedule": [
+        {
+          "start": 0,
+          "end": 140,
+          "exec": 140,
+          "task_id": 15
+        },
+        {
+          "start": 140,
+          "end": 470,
+          "exec": 330,
+          "task_id": 14
+        },
+        {
+          "start": 470,
+          "end": 953,
+          "exec": 483
+        },
+        {
+          "start": 1000,
+          "end": 1140,
+          "exec": 140,
+          "task_id": 15
+        },
+        {
+          "start": 2000,
+          "end": 2140,
+          "exec": 140,
+          "task_id": 15
+        },
+        {
+          "start": 2500,
+          "end": 2830,
+          "exec": 330,
+          "task_id": 14
+        },
+        {
+          "start": 3000,
+          "end": 3140,
+          "exec": 140,
+          "task_id": 15
+        },
+        {
+          "start": 4000,
+          "end": 4140,
+          "exec": 140,
+          "task_id": 15
+        }
+      ],
+      "schedulability_metrics": {
+        "schedulable": true,
+        "total_utilization": 0.272,
+        "deadline_misses": 0,
+        "total_instances": 7,
+        "deadline_miss_rate": 0.0,
+        "hyperperiod": 5000,
+        "response_time_test": true,
+        "deadline_miss_test": true,
+        "liu_layland_test": true
+      }
+    }
+  ]
+}

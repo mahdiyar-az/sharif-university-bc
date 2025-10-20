@@ -1,0 +1,405 @@
+{
+  "sum_util": 30.115,
+  "tasks": [
+    {
+      "id": 0,
+      "util": 0.438,
+      "execution": 219,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 1,
+      "util": 0.332,
+      "execution": 166,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 2,
+      "util": 0.336,
+      "execution": 336,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 3,
+      "util": 0.368,
+      "execution": 184,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 4,
+      "util": 0.37,
+      "execution": 185,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 5,
+      "util": 0.388,
+      "execution": 388,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 6,
+      "util": 0.398,
+      "execution": 199,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 7,
+      "util": 0.419,
+      "execution": 419,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 8,
+      "util": 0.434,
+      "execution": 217,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 9,
+      "util": 0.434,
+      "execution": 217,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 10,
+      "util": 0.438,
+      "execution": 219,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 11,
+      "util": 0.447,
+      "execution": 447,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 12,
+      "util": 0.45,
+      "execution": 225,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 13,
+      "util": 0.452,
+      "execution": 226,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 14,
+      "util": 0.457,
+      "execution": 457,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 15,
+      "util": 0.462,
+      "execution": 231,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 16,
+      "util": 0.472,
+      "execution": 236,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 17,
+      "util": 0.478,
+      "execution": 239,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 18,
+      "util": 0.484,
+      "execution": 242,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 19,
+      "util": 0.494,
+      "execution": 247,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 20,
+      "util": 0.502,
+      "execution": 251,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 21,
+      "util": 0.506,
+      "execution": 253,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 22,
+      "util": 0.51,
+      "execution": 255,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 23,
+      "util": 0.552,
+      "execution": 276,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 24,
+      "util": 0.562,
+      "execution": 281,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 25,
+      "util": 0.568,
+      "execution": 284,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 26,
+      "util": 0.588,
+      "execution": 294,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 27,
+      "util": 0.592,
+      "execution": 296,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 28,
+      "util": 0.604,
+      "execution": 302,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 29,
+      "util": 0.622,
+      "execution": 311,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 30,
+      "util": 0.704,
+      "execution": 352,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 31,
+      "util": 0.712,
+      "execution": 356,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 32,
+      "util": 0.738,
+      "execution": 369,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 33,
+      "util": 0.752,
+      "execution": 376,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 34,
+      "util": 0.816,
+      "execution": 408,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 35,
+      "util": 0.878,
+      "execution": 439,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 36,
+      "util": 0.894,
+      "execution": 447,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 37,
+      "util": 0.9,
+      "execution": 450,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 38,
+      "util": 0.906,
+      "execution": 453,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 39,
+      "util": 0.914,
+      "execution": 457,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 40,
+      "util": 0.924,
+      "execution": 462,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 41,
+      "util": 0.946,
+      "execution": 473,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 42,
+      "util": 0.958,
+      "execution": 479,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 43,
+      "util": 0.966,
+      "execution": 483,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 44,
+      "util": 0.966,
+      "execution": 483,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 45,
+      "util": 0.976,
+      "execution": 488,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 46,
+      "util": 0.982,
+      "execution": 491,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 47,
+      "util": 0.99,
+      "execution": 495,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 48,
+      "util": 0.998,
+      "execution": 499,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 49,
+      "util": 0.876,
+      "execution": 438,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    }
+  ]
+}

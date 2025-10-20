@@ -1,0 +1,405 @@
+{
+  "sum_util": 7.758200564972091,
+  "tasks": [
+    {
+      "id": 0,
+      "util": 0.10033333333333333,
+      "execution": 301,
+      "period": 3000,
+      "deadline": 3000,
+      "type": "hard"
+    },
+    {
+      "id": 1,
+      "util": 0.04477777777777778,
+      "execution": 403,
+      "period": 9000,
+      "deadline": 9000,
+      "type": "hard"
+    },
+    {
+      "id": 2,
+      "util": 0.1085,
+      "execution": 217,
+      "period": 2000,
+      "deadline": 2000,
+      "type": "hard"
+    },
+    {
+      "id": 3,
+      "util": 0.048,
+      "execution": 384,
+      "period": 8000,
+      "deadline": 8000,
+      "type": "hard"
+    },
+    {
+      "id": 4,
+      "util": 0.116,
+      "execution": 116,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 5,
+      "util": 0.256,
+      "execution": 384,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "hard"
+    },
+    {
+      "id": 6,
+      "util": 0.504,
+      "execution": 252,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 7,
+      "util": 0.124,
+      "execution": 186,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "hard"
+    },
+    {
+      "id": 8,
+      "util": 0.055285714285714285,
+      "execution": 387,
+      "period": 7000,
+      "deadline": 7000,
+      "type": "hard"
+    },
+    {
+      "id": 9,
+      "util": 0.09266666666666666,
+      "execution": 278,
+      "period": 3000,
+      "deadline": 3000,
+      "type": "hard"
+    },
+    {
+      "id": 10,
+      "util": 0.25733333333333336,
+      "execution": 386,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "hard"
+    },
+    {
+      "id": 11,
+      "util": 0.015272727272727273,
+      "execution": 84,
+      "period": 5500,
+      "deadline": 5500,
+      "type": "hard"
+    },
+    {
+      "id": 12,
+      "util": 0.07,
+      "execution": 35,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 13,
+      "util": 0.308,
+      "execution": 154,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 14,
+      "util": 0.03983333333333333,
+      "execution": 239,
+      "period": 6000,
+      "deadline": 6000,
+      "type": "hard"
+    },
+    {
+      "id": 15,
+      "util": 0.298,
+      "execution": 298,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 16,
+      "util": 0.38,
+      "execution": 190,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 17,
+      "util": 0.37,
+      "execution": 185,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 18,
+      "util": 0.1805,
+      "execution": 361,
+      "period": 2000,
+      "deadline": 2000,
+      "type": "hard"
+    },
+    {
+      "id": 19,
+      "util": 0.086,
+      "execution": 86,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 20,
+      "util": 0.043,
+      "execution": 43,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 21,
+      "util": 0.0011632047477744807,
+      "execution": 196,
+      "period": 168500,
+      "deadline": 168500,
+      "type": "hard"
+    },
+    {
+      "id": 22,
+      "util": 0.222,
+      "execution": 222,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "hard"
+    },
+    {
+      "id": 23,
+      "util": 0.102,
+      "execution": 51,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 24,
+      "util": 0.226,
+      "execution": 339,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "hard"
+    },
+    {
+      "id": 25,
+      "util": 0.48,
+      "execution": 240,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 26,
+      "util": 0.010818181818181819,
+      "execution": 357,
+      "period": 33000,
+      "deadline": 33000,
+      "type": "hard"
+    },
+    {
+      "id": 27,
+      "util": 0.11171428571428571,
+      "execution": 391,
+      "period": 3500,
+      "deadline": 3500,
+      "type": "hard"
+    },
+    {
+      "id": 28,
+      "util": 0.342,
+      "execution": 171,
+      "period": 500,
+      "deadline": 500,
+      "type": "hard"
+    },
+    {
+      "id": 29,
+      "util": 0.025333333333333333,
+      "execution": 152,
+      "period": 6000,
+      "deadline": 6000,
+      "type": "hard"
+    },
+    {
+      "id": 30,
+      "util": 0.20266666666666666,
+      "execution": 304,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "soft"
+    },
+    {
+      "id": 31,
+      "util": 0.222,
+      "execution": 222,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "soft"
+    },
+    {
+      "id": 32,
+      "util": 0.206,
+      "execution": 103,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 33,
+      "util": 0.052307692307692305,
+      "execution": 340,
+      "period": 6500,
+      "deadline": 6500,
+      "type": "soft"
+    },
+    {
+      "id": 34,
+      "util": 0.030076923076923077,
+      "execution": 391,
+      "period": 13000,
+      "deadline": 13000,
+      "type": "soft"
+    },
+    {
+      "id": 35,
+      "util": 0.055,
+      "execution": 165,
+      "period": 3000,
+      "deadline": 3000,
+      "type": "soft"
+    },
+    {
+      "id": 36,
+      "util": 0.196,
+      "execution": 196,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "soft"
+    },
+    {
+      "id": 37,
+      "util": 0.0316,
+      "execution": 237,
+      "period": 7500,
+      "deadline": 7500,
+      "type": "soft"
+    },
+    {
+      "id": 38,
+      "util": 0.292,
+      "execution": 438,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "soft"
+    },
+    {
+      "id": 39,
+      "util": 0.044,
+      "execution": 44,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "soft"
+    },
+    {
+      "id": 40,
+      "util": 0.05733333333333333,
+      "execution": 86,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "soft"
+    },
+    {
+      "id": 41,
+      "util": 0.22066666666666668,
+      "execution": 331,
+      "period": 1500,
+      "deadline": 1500,
+      "type": "soft"
+    },
+    {
+      "id": 42,
+      "util": 0.152,
+      "execution": 76,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 43,
+      "util": 0.076,
+      "execution": 76,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "soft"
+    },
+    {
+      "id": 44,
+      "util": 0.031217391304347825,
+      "execution": 359,
+      "period": 11500,
+      "deadline": 11500,
+      "type": "soft"
+    },
+    {
+      "id": 45,
+      "util": 0.4,
+      "execution": 200,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 46,
+      "util": 0.0708,
+      "execution": 354,
+      "period": 5000,
+      "deadline": 5000,
+      "type": "soft"
+    },
+    {
+      "id": 47,
+      "util": 0.302,
+      "execution": 302,
+      "period": 1000,
+      "deadline": 1000,
+      "type": "soft"
+    },
+    {
+      "id": 48,
+      "util": 0.144,
+      "execution": 72,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    },
+    {
+      "id": 49,
+      "util": 0.176,
+      "execution": 88,
+      "period": 500,
+      "deadline": 500,
+      "type": "soft"
+    }
+  ]
+}

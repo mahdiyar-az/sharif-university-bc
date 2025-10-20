@@ -1,0 +1,345 @@
+{
+  "power_metrics": {
+    "total_power": 5.088418763468111,
+    "cores": [
+      {
+        "core_id": 0,
+        "total_power": 0.9252480000000001,
+        "dynamic_power": 0.8052480000000001,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.466
+      },
+      {
+        "core_id": 1,
+        "total_power": 0.5948072727272727,
+        "dynamic_power": 0.47480727272727274,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2747727272727273
+      },
+      {
+        "core_id": 2,
+        "total_power": 0.5931839999999999,
+        "dynamic_power": 0.473184,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2738333333333333
+      },
+      {
+        "core_id": 3,
+        "total_power": 0.5937327157894737,
+        "dynamic_power": 0.47373271578947374,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2741508771929825
+      },
+      {
+        "core_id": 4,
+        "total_power": 0.5901755076923076,
+        "dynamic_power": 0.4701755076923077,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2720923076923077
+      },
+      {
+        "core_id": 5,
+        "total_power": 0.5952065454545454,
+        "dynamic_power": 0.47520654545454544,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2750037878787879
+      },
+      {
+        "core_id": 6,
+        "total_power": 0.5972571428571429,
+        "dynamic_power": 0.4772571428571429,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2761904761904762
+      },
+      {
+        "core_id": 7,
+        "total_power": 0.5988075789473684,
+        "dynamic_power": 0.4788075789473684,
+        "static_power": 0.12,
+        "voltage": 1.2,
+        "frequency": 2.4,
+        "utilization": 0.2770877192982456
+      }
+    ],
+    "sum_utilization": 3.960181716994984
+  },
+  "qos_metrics": {
+    "average_system_qos": 1.0,
+    "cores": {
+      "0": {
+        "1": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 1,
+          "missed_instances": 0,
+          "period": 500,
+          "deadline": 500
+        }
+      },
+      "1": {
+        "11": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 22,
+          "missed_instances": 0,
+          "period": 1000,
+          "deadline": 1000
+        },
+        "21": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 11,
+          "missed_instances": 0,
+          "period": 2000,
+          "deadline": 2000
+        },
+        "20": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 2,
+          "missed_instances": 0,
+          "period": 11000,
+          "deadline": 11000
+        }
+      },
+      "2": {
+        "19": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 24,
+          "missed_instances": 0,
+          "period": 1500,
+          "deadline": 1500
+        },
+        "14": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 9,
+          "missed_instances": 0,
+          "period": 4000,
+          "deadline": 4000
+        },
+        "25": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 12,
+          "missed_instances": 0,
+          "period": 4500,
+          "deadline": 4500
+        }
+      },
+      "3": {
+        "2": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 4275,
+          "missed_instances": 0,
+          "period": 2000,
+          "deadline": 2000
+        },
+        "4": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 2850,
+          "missed_instances": 0,
+          "period": 3000,
+          "deadline": 3000
+        },
+        "22": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 1900,
+          "missed_instances": 0,
+          "period": 4500,
+          "deadline": 4500
+        },
+        "17": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 950,
+          "missed_instances": 0,
+          "period": 9500,
+          "deadline": 9500
+        },
+        "24": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 684,
+          "missed_instances": 0,
+          "period": 12500,
+          "deadline": 12500
+        }
+      },
+      "4": {
+        "27": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 65,
+          "missed_instances": 0,
+          "period": 1000,
+          "deadline": 1000
+        },
+        "7": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 65,
+          "missed_instances": 0,
+          "period": 1000,
+          "deadline": 1000
+        },
+        "12": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 26,
+          "missed_instances": 0,
+          "period": 2500,
+          "deadline": 2500
+        },
+        "28": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 10,
+          "missed_instances": 0,
+          "period": 6500,
+          "deadline": 6500
+        }
+      },
+      "5": {
+        "16": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 264,
+          "missed_instances": 0,
+          "period": 1000,
+          "deadline": 1000
+        },
+        "8": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 176,
+          "missed_instances": 0,
+          "period": 1500,
+          "deadline": 1500
+        },
+        "29": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 48,
+          "missed_instances": 0,
+          "period": 5500,
+          "deadline": 5500
+        },
+        "13": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 34,
+          "missed_instances": 0,
+          "period": 8000,
+          "deadline": 8000
+        },
+        "10": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 24,
+          "missed_instances": 0,
+          "period": 11000,
+          "deadline": 11000
+        }
+      },
+      "6": {
+        "3": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 42,
+          "missed_instances": 0,
+          "period": 500,
+          "deadline": 500
+        },
+        "26": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 7,
+          "missed_instances": 0,
+          "period": 3000,
+          "deadline": 3000
+        },
+        "9": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 7,
+          "missed_instances": 0,
+          "period": 3000,
+          "deadline": 3000
+        },
+        "18": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 7,
+          "missed_instances": 0,
+          "period": 3500,
+          "deadline": 3500
+        }
+      },
+      "7": {
+        "6": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 627,
+          "missed_instances": 0,
+          "period": 500,
+          "deadline": 500
+        },
+        "15": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 209,
+          "missed_instances": 0,
+          "period": 1500,
+          "deadline": 1500
+        },
+        "23": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 76,
+          "missed_instances": 0,
+          "period": 5500,
+          "deadline": 5500
+        },
+        "5": {
+          "deadline_miss_rate": 0.0,
+          "average_utility": 1.0,
+          "total_instances": 35,
+          "missed_instances": 0,
+          "period": 9500,
+          "deadline": 9500
+        }
+      }
+    }
+  },
+  "schedulability_metrics": {
+    "system_deadline_miss_rate": 0.0,
+    "total_deadline_misses": 0,
+    "total_instances": 12421,
+    "schedulable_cores": 8,
+    "total_cores": 8,
+    "schedulability_ratio": 1.0,
+    "average_utilization": 0.2986414036073576,
+    "response_time_violations": 0,
+    "critical_task_violations": 0,
+    "system_reliability": 1.0
+  }
+}

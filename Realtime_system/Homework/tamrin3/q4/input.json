@@ -1,0 +1,4 @@
+[
+  {"id": "T1", "execution_time": 2, "period": 5, "deadline": 5},
+  {"id": "T2", "execution_time": 1, "period": 3, "deadline": 3}
+]

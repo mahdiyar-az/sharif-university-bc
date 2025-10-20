@@ -1,0 +1,704 @@
+[
+    {
+        "arrival_time": 1,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 10,
+        "start_time": 1.772650229865414,
+        "finish_time": 2.0308817040815037,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 2,
+        "amount": 4,
+        "consumer": "House3",
+        "deadline": 14,
+        "start_time": 2.220908019224035,
+        "finish_time": 2.221908019224035,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 1,
+        "amount": 2,
+        "consumer": "House2",
+        "deadline": 14,
+        "start_time": 2.2419872655231416,
+        "finish_time": 2.2429872655231415,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 3,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 15,
+        "start_time": 3.950546626594485,
+        "finish_time": 3.9618603977995512,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 3,
+        "amount": 3,
+        "consumer": "House3",
+        "deadline": 17,
+        "start_time": 4.23958595826553,
+        "finish_time": 4.8939833250679365,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 4,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 13,
+        "start_time": 5.0692320239275235,
+        "finish_time": 5.070232023927524,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 4,
+        "amount": 4,
+        "consumer": "House2",
+        "deadline": 18,
+        "start_time": 5.3996856619384035,
+        "finish_time": 5.4075669950395024,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 5,
+        "amount": 3,
+        "consumer": "House2",
+        "deadline": 13,
+        "start_time": 5.891455886980148,
+        "finish_time": 6.102919957628931,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 6,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 11,
+        "start_time": 6.515086614884086,
+        "finish_time": 6.594409476715032,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 6,
+        "amount": 1,
+        "consumer": "House2",
+        "deadline": 15,
+        "start_time": 6.646831827223586,
+        "finish_time": 7.466510334310553,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 6,
+        "amount": 2,
+        "consumer": "House2",
+        "deadline": 21,
+        "start_time": 9.778105715925356,
+        "finish_time": 10.708934794128472,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 8,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 20,
+        "start_time": 10.756665053590122,
+        "finish_time": 10.757665053590122,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 10,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 16,
+        "start_time": 10.797308421376284,
+        "finish_time": 10.798308421376284,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 10,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 17,
+        "start_time": 10.922110258219728,
+        "finish_time": 11.19304129827143,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 11,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 19,
+        "start_time": 13.423455734547906,
+        "finish_time": 13.424455734547905,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 12,
+        "amount": 2,
+        "consumer": "House1",
+        "deadline": 21,
+        "start_time": 13.596596632311876,
+        "finish_time": 13.632491196212431,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 12,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 21,
+        "start_time": 14.08474216228712,
+        "finish_time": 14.085742162287119,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 9,
+        "amount": 3,
+        "consumer": "House2",
+        "deadline": 24,
+        "start_time": 14.915674473976784,
+        "finish_time": 15.554273015556713,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 13,
+        "amount": 1,
+        "consumer": "House1",
+        "deadline": 20,
+        "start_time": 15.742936622121404,
+        "finish_time": 15.743936622121403,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 14,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 21,
+        "start_time": 16.606778741286163,
+        "finish_time": 16.607778741286165,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 15,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 28,
+        "start_time": 17.14591841655207,
+        "finish_time": 17.146918416552072,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 11,
+        "amount": 2,
+        "consumer": "House3",
+        "deadline": 22,
+        "start_time": 17.41947100866955,
+        "finish_time": 17.42047100866955,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 16,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 24,
+        "start_time": 17.52237774545533,
+        "finish_time": 17.52337774545533,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 12,
+        "amount": 2,
+        "consumer": "House3",
+        "deadline": 26,
+        "start_time": 17.635641891229557,
+        "finish_time": 17.754754340790402,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 17,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 28,
+        "start_time": 18.396647126336838,
+        "finish_time": 18.39764712633684,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 15,
+        "amount": 3,
+        "consumer": "House2",
+        "deadline": 29,
+        "start_time": 18.44123367237128,
+        "finish_time": 18.826571727514306,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 18,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 24,
+        "start_time": 19.15683597452576,
+        "finish_time": 19.423922171500976,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 18,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 31,
+        "start_time": 19.733124532784903,
+        "finish_time": 19.734124532784904,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 19,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 26,
+        "start_time": 20.10974187698856,
+        "finish_time": 20.367927157839873,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 15,
+        "amount": 1,
+        "consumer": "House2",
+        "deadline": 20,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 20,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 27,
+        "start_time": 20.4883341953256,
+        "finish_time": 20.4893341953256,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 19,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 28,
+        "start_time": 21.853372971151668,
+        "finish_time": 22.287978769431817,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 28,
+        "start_time": 22.5719881256396,
+        "finish_time": 23.90551732875969,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 20,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 34,
+        "start_time": 24.261569811603813,
+        "finish_time": 24.262569811603814,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 17,
+        "amount": 1,
+        "consumer": "House2",
+        "deadline": 24,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 29,
+        "start_time": 24.63712076808024,
+        "finish_time": 24.707523502711943,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 20,
+        "amount": 3,
+        "consumer": "House2",
+        "deadline": 30,
+        "start_time": 24.994005769288158,
+        "finish_time": 24.99500576928816,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 35,
+        "start_time": 25.130535697410863,
+        "finish_time": 25.1504527773779,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 35,
+        "start_time": 25.271421749602112,
+        "finish_time": 25.272421749602113,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 35,
+        "start_time": 25.983294957938792,
+        "finish_time": 26.32084063884955,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 22,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 30,
+        "start_time": 26.885976532266547,
+        "finish_time": 26.886976532266548,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 4,
+        "consumer": "House3",
+        "deadline": 28,
+        "start_time": 27.856904714575222,
+        "finish_time": 28.662060953595418,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 21,
+        "amount": 4,
+        "consumer": "House2",
+        "deadline": 27,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 23,
+        "amount": 5,
+        "consumer": "House3",
+        "deadline": 28,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 25,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 34,
+        "start_time": 29.38107714211138,
+        "finish_time": 29.733379925691608,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 22,
+        "amount": 2,
+        "consumer": "House2",
+        "deadline": 29,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 23,
+        "amount": 5,
+        "consumer": "House2",
+        "deadline": 29,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 26,
+        "amount": 1,
+        "consumer": "House1",
+        "deadline": 40,
+        "start_time": 30.113973466615665,
+        "finish_time": 30.311519202069036,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 27,
+        "amount": 5,
+        "consumer": "House3",
+        "deadline": 32,
+        "start_time": 30.635946738085227,
+        "finish_time": 30.63694673808523,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 23,
+        "amount": 5,
+        "consumer": "House2",
+        "deadline": 35,
+        "start_time": 31.019535948147794,
+        "finish_time": 31.020535948147796,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 27,
+        "amount": 3,
+        "consumer": "House3",
+        "deadline": 35,
+        "start_time": 31.0826083484075,
+        "finish_time": 32.66812822399332,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 28,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 35,
+        "start_time": 32.75876692826735,
+        "finish_time": 33.852359042259955,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 26,
+        "amount": 2,
+        "consumer": "House2",
+        "deadline": 33,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 29,
+        "amount": 1,
+        "consumer": "House1",
+        "deadline": 37,
+        "start_time": 33.919141604128086,
+        "finish_time": 33.920141604128084,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 32,
+        "amount": 1,
+        "consumer": "House1",
+        "deadline": 38,
+        "start_time": 34.15306561430149,
+        "finish_time": 34.15406561430149,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 28,
+        "amount": 5,
+        "consumer": "House3",
+        "deadline": 41,
+        "start_time": 34.44368615771493,
+        "finish_time": 34.444686157714926,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 32,
+        "amount": 2,
+        "consumer": "House1",
+        "deadline": 45,
+        "start_time": 35.038776525817056,
+        "finish_time": 36.218595591784606,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 24,
+        "amount": 2,
+        "consumer": "House2",
+        "deadline": 36,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 28,
+        "amount": 4,
+        "consumer": "House3",
+        "deadline": 35,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 33,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 42,
+        "start_time": 36.268137413733484,
+        "finish_time": 36.26913741373348,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 34,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 41,
+        "start_time": 36.42393240578456,
+        "finish_time": 36.42493240578456,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 28,
+        "amount": 2,
+        "consumer": "House2",
+        "deadline": 42,
+        "start_time": 37.32960354412514,
+        "finish_time": 37.351179038096674,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 34,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 45,
+        "start_time": 37.61899199204514,
+        "finish_time": 37.619991992045136,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 37,
+        "amount": 4,
+        "consumer": "House3",
+        "deadline": 44,
+        "start_time": 37.82466826987777,
+        "finish_time": 37.82566826987777,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 35,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 45,
+        "start_time": 38.5590548092438,
+        "finish_time": 38.560054809243795,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 32,
+        "amount": 3,
+        "consumer": "House2",
+        "deadline": 38,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_deadline"
+    },
+    {
+        "arrival_time": 36,
+        "amount": 5,
+        "consumer": "House1",
+        "deadline": 46,
+        "start_time": 39.060294049511405,
+        "finish_time": 39.47403261886428,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 37,
+        "amount": 3,
+        "consumer": "House1",
+        "deadline": 49,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 38,
+        "amount": 4,
+        "consumer": "House1",
+        "deadline": 45,
+        "start_time": 39.671114381932775,
+        "finish_time": 39.813192474250734,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 29,
+        "amount": 4,
+        "consumer": "House2",
+        "deadline": 41,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 38,
+        "amount": 5,
+        "consumer": "House3",
+        "deadline": 49,
+        "start_time": 39.9635430808202,
+        "finish_time": 39.9645430808202,
+        "status": "processed"
+    },
+    {
+        "arrival_time": 39,
+        "amount": 1,
+        "consumer": "House3",
+        "deadline": 48,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 30,
+        "amount": 4,
+        "consumer": "House2",
+        "deadline": 45,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 39,
+        "amount": 5,
+        "consumer": "House3",
+        "deadline": 48,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 32,
+        "amount": 1,
+        "consumer": "House2",
+        "deadline": 44,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 32,
+        "amount": 4,
+        "consumer": "House2",
+        "deadline": 45,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 33,
+        "amount": 1,
+        "consumer": "House2",
+        "deadline": 46,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    },
+    {
+        "arrival_time": 37,
+        "amount": 1,
+        "consumer": "House2",
+        "deadline": 42,
+        "start_time": null,
+        "finish_time": null,
+        "status": "dropped_sim_time"
+    }
+]

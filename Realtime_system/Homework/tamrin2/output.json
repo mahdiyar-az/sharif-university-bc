@@ -1,0 +1,51 @@
+[
+    {
+        "taskId": 1,
+        "executionTimes": [
+            0,
+            5
+        ]
+    },
+    {
+        "taskId": 2,
+        "executionTimes": [
+            12,
+            16
+        ]
+    },
+    {
+        "taskId": 3,
+        "executionTimes": [
+            5,
+            11
+        ]
+    },
+    {
+        "taskId": 4,
+        "executionTimes": [
+            16,
+            18
+        ]
+    },
+    {
+        "taskId": 5,
+        "executionTimes": [
+            18,
+            21
+        ]
+    },
+    {
+        "taskId": 6,
+        "executionTimes": [
+            11,
+            12
+        ]
+    },
+    {
+        "taskId": 7,
+        "executionTimes": [
+            21,
+            23
+        ]
+    }
+]
